@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Voice AI Agent",
+  "description": "A real-time multilingual voice agent for booking, rescheduling, and managing clinical appointments in English, Hindi, and Tamil.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

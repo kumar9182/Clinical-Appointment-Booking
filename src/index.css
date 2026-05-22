@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* High Density Design Theme Utility Classes */
+.border-panel {
+  border: 1px solid #1e293b;
+}
+.bg-panel {
+  background-color: #0f172a;
+}
+.bg-active {
+  background-color: #1e293b;
+}
+.text-latency-green {
+  color: #4ade80;
+}
+.text-latency-warn {
+  color: #facc15;
+}
+
